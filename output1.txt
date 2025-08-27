@@ -1,0 +1,19 @@
+=== Verification of Cholesky decomposition formulas ===
+
+L[0,0] = 2.000000, Formula = 2.000000, Match = Matched
+L[1,1] = 1.658312, Formula = 1.658312, Match = Matched
+L[1,0] = 0.500000, Formula = 0.500000, Match = Matched
+L[2,2] = 1.087115, Formula = 1.087115, Match = Matched
+L[2,0] = 0.500000, Formula = 0.500000, Match = Matched
+L[2,1] = -0.753778, Formula = -0.753778, Match = Matched
+L[3,3] = 1.240347, Formula = 1.240347, Match = Matched
+L[3,0] = 0.500000, Formula = 0.500000, Match = Matched
+L[3,1] = 0.452267, Formula = 0.452267, Match = Matched
+L[3,2] = 0.083624, Formula = 0.083624, Match = Matched
+
+=== Solution of Ax = b using Cholesky decomposition ===
+
+x1 = -0.000000
+x2 = 1.000000
+x3 = 1.000000
+x4 = 1.000000
